@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<title>mont.family</title>
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:"Bricolage Grotesque";src:url(/fonts/BricolageGrotesque-latin-opsz.woff2) format("woff2");font-weight:200 800;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/Inter-latin-wght.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Inter;src:url(/fonts/Inter-latin-wght-italic.woff2) format("woff2");font-weight:100 900;font-style:italic;font-display:swap}
+:root{--green:#1f4d3a;--green-deep:#163a2b;--green-line:#4c7563;--yellow:#f2c94c;--yellow-dot:#e0b53a;--paper:#f7f6f1;--surface:#fff;--ink:#1c2420;--muted:#4a5650;--muted-2:#5a6660;--line:#dce3de;--pill-line:#b8c9bf;--pill-ink:#3f6b57;--on-green-muted:#dde8e1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1040px;margin:0 auto;padding:24px 20px 40px}
+header{background:var(--green);color:var(--paper);border-radius:14px;padding:30px 36px 28px;display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+header .bird{flex:none;width:72px;height:72px}
+.wm{margin:0;font-family:"Bricolage Grotesque",Inter,sans-serif;font-weight:700;font-size:52px;line-height:1;letter-spacing:-.01em;color:var(--paper);white-space:nowrap}
+.wm svg{display:inline-block;width:.3em;height:.3em;margin:0 .03em;vertical-align:0}
+.tag{margin:8px 0 0;font-size:15px;color:var(--on-green-muted)}
+h2{font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:22px;font-weight:700;color:var(--green);margin:28px 0 12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+a.tile{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 18px;color:var(--ink);text-decoration:none;transition:border-color .15s,box-shadow .15s}
+a.tile:hover{border-color:var(--green);box-shadow:0 2px 10px rgba(31,77,58,.12)}
+a.tile:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+.tile .top{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.tile h3{margin:0;font-family:"Bricolage Grotesque",Inter,sans-serif;font-size:19px;font-weight:700;color:var(--green)}
+.tile p{margin:0;font-size:13.5px;line-height:1.45}
+.tile .host{font-size:12px;color:var(--muted-2)}
+.pill{border:1px solid var(--pill-line);border-radius:999px;padding:1px 8px;font-size:12px;font-weight:600;color:var(--pill-ink);white-space:nowrap}
+footer{margin-top:28px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted-2)}
+footer a{color:var(--green)}
+@media (max-width:560px){header{padding:24px 20px}.wm{font-size:38px}header .bird{width:56px;height:56px}}
+@media (prefers-reduced-motion:reduce){a.tile{transition:none}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="fm" viewBox="0 0 100 100"><path d="M8 66C22 40 38 36 50 58C62 36 78 40 92 66" fill="none" stroke="#1C2420" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path fill="#1C2420" d="M44.5 60L50 77L55.5 60Z"/></symbol>
+<symbol id="dotm" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="#F2C94C"/><g transform="translate(17 15) scale(.66)"><use href="#fm"/></g></symbol>
+</defs></svg>
+<div class="wrap">
+<header>
+<svg class="bird" viewBox="0 0 100 100" role="img" aria-label="The mont.family bird"><path d="M8 62C22 36 38 32 50 54C62 32 78 36 92 62" fill="none" stroke="#F7F6F1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/><path fill="#F7F6F1" d="M45 56L50 72L55 56Z"/><circle cx="85" cy="84" r="5.5" fill="#F2C94C"/></svg>
+<div>
+<h1 class="wm">mont<svg viewBox="0 0 100 100" aria-hidden="true"><use href="#dotm"/></svg>family</h1>
+<p class="tag">Our household, in one place.</p>
+</div>
+</header>
+
+<h2>Our apps</h2>
+<div class="grid">
+<a class="tile" href="https://projects.mont.family"><div class="top"><h3>Plane</h3></div><p>Projects, plans and what's next</p><span class="host">projects.mont.family</span></a>
+<a class="tile" href="https://finance.mont.family"><div class="top"><h3>Actual</h3></div><p>Our budget and accounts</p><span class="host">finance.mont.family</span></a>
+<a class="tile" href="https://assets.mont.family"><div class="top"><h3>Homebox</h3></div><p>What we own, receipts and warranties</p><span class="host">assets.mont.family</span></a>
+<a class="tile" href="https://health.mont.family"><div class="top"><h3>HealthTrack</h3></div><p>Our health records</p><span class="host">health.mont.family</span></a>
+<a class="tile" href="https://cal.mont.family"><div class="top"><h3>Calendar</h3></div><p>The family calendar</p><span class="host">cal.mont.family</span></a>
+<a class="tile" href="https://reports.mont.family"><div class="top"><h3>Reports</h3></div><p>Our strategy, pillars and reports</p><span class="host">reports.mont.family</span></a>
+<a class="tile" href="https://cloud.mont.family"><div class="top"><h3>Nextcloud</h3><span class="pill">Own sign-in</span></div><p>Files, notes and documents</p><span class="host">cloud.mont.family</span></a>
+<a class="tile" href="https://git.mont.family"><div class="top"><h3>Gitea</h3><span class="pill">Own sign-in</span></div><p>Code and skills</p><span class="host">git.mont.family</span></a>
+</div>
+
+<footer>
+<span>mont.family &middot; for Johno, Olivia and the family</span>
+<span>Something not here? <a href="https://montfamily.cloudflareaccess.com/">Open the full app launcher</a></span>
+</footer>
+</div>
+</body>
+</html>
